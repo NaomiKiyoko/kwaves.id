@@ -1,0 +1,16 @@
+# Unzip the project
+unzip kwaves.zip
+cd kwaves
+
+# Install dependencies (test locally first)
+npm install
+npm run dev
+# → check http://localhost:3000 looks good, then Ctrl+C
+
+# Push to GitHub
+git init
+git add .
+git commit -m "init: kwaves"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/kwaves.git
+git push -u origin main
